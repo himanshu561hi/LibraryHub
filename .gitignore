@@ -15,7 +15,6 @@ question-bank/datasets/
 question-bank/master/
 
 # Production Builds
-frontend/dist
 dist-ssr
 
 # Local Environment Variables
