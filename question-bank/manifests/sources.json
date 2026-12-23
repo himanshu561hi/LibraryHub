@@ -1,0 +1,273 @@
+{
+  "generatedAt": "2026-12-23T05:44:48.108994+00:00",
+  "sources": [
+    {
+      "id": "ai4bharat/MILU-1.5",
+      "datasetName": "AI4Bharat MILU-1.5 (English & Hindi)",
+      "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+      "license": "CC-BY-4.0",
+      "attribution": "AI4Bharat (MILU: A Multi-task Indic Language Understanding Benchmark, CC BY 4.0). https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "notes": "Multi-task Indic Language Understanding Benchmark covering Indian national and state competitive exams in English and Hindi.",
+      "downloadedAt": "2026-12-23T05:44:29.575694+00:00",
+      "files": [
+        {
+          "filename": "English/test-00000-of-00001.parquet",
+          "localPath": "datasets/raw/ai4bharat_milu_1_5/English/test-00000-of-00001.parquet",
+          "sizeBytes": 1799821,
+          "sha256": "d95f29f190a949ca0c16b1f11520ab62c431a577a89be8f2f7ae7c3755cadd10"
+        },
+        {
+          "filename": "English/validation-00000-of-00001.parquet",
+          "localPath": "datasets/raw/ai4bharat_milu_1_5/English/validation-00000-of-00001.parquet",
+          "sizeBytes": 124203,
+          "sha256": "9704c65981c48bafeafaad856fede8c71eb7abd2d734c28a6cc9e9efe3dacd94"
+        },
+        {
+          "filename": "Hindi/test-00000-of-00001.parquet",
+          "localPath": "datasets/raw/ai4bharat_milu_1_5/Hindi/test-00000-of-00001.parquet",
+          "sizeBytes": 2583845,
+          "sha256": "47f2fc230542f9b52453a06dcb478cca10d8416a28b7a4c0a155f4404b705ab3"
+        },
+        {
+          "filename": "Hindi/validation-00000-of-00001.parquet",
+          "localPath": "datasets/raw/ai4bharat_milu_1_5/Hindi/validation-00000-of-00001.parquet",
+          "sizeBytes": 150037,
+          "sha256": "eda32f120fc3d13d0e8939f004f8f715dc1df10b346c62ac200517c9fe788902"
+        }
+      ],
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "deepmind/aqua_rat",
+      "datasetName": "DeepMind AQuA-RAT",
+      "sourceUrl": "https://huggingface.co/datasets/deepmind/aqua_rat",
+      "license": "Apache-2.0",
+      "attribution": "DeepMind AQuA-RAT (Ling et al., ACL 2017, Apache License 2.0). https://huggingface.co/datasets/deepmind/aqua_rat",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "notes": "Algebraic and Quantitative Aptitude MCQs with step-by-step rationales (explanations).",
+      "downloadedAt": "2026-12-23T05:44:33.152593+00:00",
+      "files": [
+        {
+          "filename": "raw/train-00000-of-00001.parquet",
+          "localPath": "datasets/raw/deepmind_aqua_rat/raw/train-00000-of-00001.parquet",
+          "sizeBytes": 25418552,
+          "sha256": "b9e0ee4d72661e3d00002553fb210938f50528b42cc72809fde18b8119c96778"
+        },
+        {
+          "filename": "raw/validation-00000-of-00001.parquet",
+          "localPath": "datasets/raw/deepmind_aqua_rat/raw/validation-00000-of-00001.parquet",
+          "sizeBytes": 76084,
+          "sha256": "99605f7d8e5b322445e6585cf6f1d0144f7e8e6f1e2f99672d40dc53fd3e61f5"
+        },
+        {
+          "filename": "raw/test-00000-of-00001.parquet",
+          "localPath": "datasets/raw/deepmind_aqua_rat/raw/test-00000-of-00001.parquet",
+          "sizeBytes": 74040,
+          "sha256": "3bb85756cac23fe0b0aba0b9fd0567a73f075d5aa5511b8bd7499d1cd8dbb4d1"
+        }
+      ],
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "CohereLabs/Global-MMLU",
+      "datasetName": "CohereLabs Global-MMLU (EN & HI)",
+      "sourceUrl": "https://huggingface.co/datasets/CohereLabs/Global-MMLU",
+      "license": "Apache-2.0",
+      "attribution": "Cohere For AI / CohereLabs Global-MMLU (Apache License 2.0). https://huggingface.co/datasets/CohereLabs/Global-MMLU",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "notes": "Multilingual culturally-verified MMLU benchmark in English and Hindi across 57 subjects.",
+      "downloadedAt": "2026-12-23T05:44:36.680755+00:00",
+      "files": [
+        {
+          "filename": "en/dev-00000-of-00001.parquet",
+          "localPath": "datasets/raw/coherelabs_global_mmlu/en/dev-00000-of-00001.parquet",
+          "sizeBytes": 90574,
+          "sha256": "86e985fb70b49130d751c7c5b255767348a8590793dc794ff0f34f1b8bd2d16f"
+        },
+        {
+          "filename": "en/test-00000-of-00001.parquet",
+          "localPath": "datasets/raw/coherelabs_global_mmlu/en/test-00000-of-00001.parquet",
+          "sizeBytes": 3910925,
+          "sha256": "5baec81ba97243728cc9557b2cba2f03aaeedf8232473db9f20cf995c6b0a1a9"
+        },
+        {
+          "filename": "hi/dev-00000-of-00001.parquet",
+          "localPath": "datasets/raw/coherelabs_global_mmlu/hi/dev-00000-of-00001.parquet",
+          "sizeBytes": 126747,
+          "sha256": "5d8674738987ce8af3641b2ded67a340d8831f57bb708424ca9de97e2896f460"
+        },
+        {
+          "filename": "hi/test-00000-of-00001.parquet",
+          "localPath": "datasets/raw/coherelabs_global_mmlu/hi/test-00000-of-00001.parquet",
+          "sizeBytes": 6140551,
+          "sha256": "f0d82c7650ef47968a22058d9a83d22834d12c4f28e23738594d903ab52bcee5"
+        }
+      ],
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "cais/mmlu",
+      "datasetName": "CAIS MMLU",
+      "sourceUrl": "https://huggingface.co/datasets/cais/mmlu",
+      "license": "MIT",
+      "attribution": "Hendrycks et al., Measuring Massive Multitask Language Understanding (MIT License). https://huggingface.co/datasets/cais/mmlu",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "notes": "57 academic and professional subjects; deduplicated against Global-MMLU during pipeline.",
+      "downloadedAt": "2026-12-23T05:44:39.072298+00:00",
+      "files": [
+        {
+          "filename": "all/dev-00000-of-00001.parquet",
+          "localPath": "datasets/raw/cais_mmlu/all/dev-00000-of-00001.parquet",
+          "sizeBytes": 76504,
+          "sha256": "2b19bde1ed8ca6b482fb283abc90e8e0d9d228947029c0b91795d64b28b3bc3f"
+        },
+        {
+          "filename": "all/validation-00000-of-00001.parquet",
+          "localPath": "datasets/raw/cais_mmlu/all/validation-00000-of-00001.parquet",
+          "sizeBytes": 408449,
+          "sha256": "66cdf0b090ccb657d18d13cd81e31fdc55c3467da9642ffb178653268a97c8ef"
+        },
+        {
+          "filename": "all/test-00000-of-00001.parquet",
+          "localPath": "datasets/raw/cais_mmlu/all/test-00000-of-00001.parquet",
+          "sizeBytes": 3504718,
+          "sha256": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7"
+        }
+      ],
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "TIGER-Lab/MMLU-Pro",
+      "datasetName": "TIGER-Lab MMLU-Pro",
+      "sourceUrl": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+      "license": "MIT",
+      "attribution": "TIGER-Lab MMLU-Pro (MIT License). https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "notes": "Challenging multi-subject reasoning and knowledge MCQs (up to 10 options normalized cleanly).",
+      "downloadedAt": "2026-12-23T05:44:41.060934+00:00",
+      "files": [
+        {
+          "filename": "data/validation-00000-of-00001.parquet",
+          "localPath": "datasets/raw/tiger_lab_mmlu_pro/data/validation-00000-of-00001.parquet",
+          "sizeBytes": 42857,
+          "sha256": "139423c23722e480c807ac4a191409a710cfce4eba744c1d641cf88e730e2078"
+        },
+        {
+          "filename": "data/test-00000-of-00001.parquet",
+          "localPath": "datasets/raw/tiger_lab_mmlu_pro/data/test-00000-of-00001.parquet",
+          "sizeBytes": 4144185,
+          "sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8"
+        }
+      ],
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "allenai/qasc",
+      "datasetName": "AI2 QASC",
+      "sourceUrl": "https://huggingface.co/datasets/allenai/qasc",
+      "license": "CC-BY-4.0",
+      "attribution": "Allen Institute for AI — QASC (Khot et al., AAAI 2020, CC BY 4.0). https://huggingface.co/datasets/allenai/qasc",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "notes": "Elementary and middle-school science MCQs with 8 choices and combined fact explanations.",
+      "downloadedAt": "2026-12-23T05:44:42.457035+00:00",
+      "files": [
+        {
+          "filename": "data/train-00000-of-00001.parquet",
+          "localPath": "datasets/raw/allenai_qasc/data/train-00000-of-00001.parquet",
+          "sizeBytes": 1967904,
+          "sha256": "b9a297b5ab55f1605c7682ffbb7042c26d7ecb9ff1e1aa5a820d4e791c8302d1"
+        },
+        {
+          "filename": "data/validation-00000-of-00001.parquet",
+          "localPath": "datasets/raw/allenai_qasc/data/validation-00000-of-00001.parquet",
+          "sizeBytes": 223553,
+          "sha256": "d1ae34ae13c5fce2c55305372c203c6cdb789728d0d7e5ea2956d55bc33f40ae"
+        }
+      ],
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "tau/commonsense_qa",
+      "datasetName": "TAU CommonsenseQA",
+      "sourceUrl": "https://huggingface.co/datasets/tau/commonsense_qa",
+      "license": "MIT",
+      "attribution": "Talmor et al., CommonsenseQA (MIT License). https://huggingface.co/datasets/tau/commonsense_qa",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "notes": "5-option verbal reasoning and commonsense knowledge MCQs.",
+      "downloadedAt": "2026-12-23T05:44:43.764628+00:00",
+      "files": [
+        {
+          "filename": "data/train-00000-of-00001.parquet",
+          "localPath": "datasets/raw/tau_commonsense_qa/data/train-00000-of-00001.parquet",
+          "sizeBytes": 1247103,
+          "sha256": "b0449767ed986bfc2ca52b1244a46ef12f732756727f3cb0a4ab69ac8b3d282b"
+        },
+        {
+          "filename": "data/validation-00000-of-00001.parquet",
+          "localPath": "datasets/raw/tau_commonsense_qa/data/validation-00000-of-00001.parquet",
+          "sizeBytes": 160240,
+          "sha256": "bdbd9bf9cc4d2349b24901038b2ab2f58e10e4e507ad2fd425dca55cd3cb6660"
+        }
+      ],
+      "status": "DOWNLOADED"
+    },
+    {
+      "id": "allenai/ai2_arc",
+      "datasetName": "AI2 ARC (Easy & Challenge)",
+      "sourceUrl": "https://huggingface.co/datasets/allenai/ai2_arc",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Allen Institute for AI — AI2 Reasoning Challenge (Clark et al., 2018, CC BY-SA 4.0). https://huggingface.co/datasets/allenai/ai2_arc",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": true,
+      "notes": "Grade-school science MCQs. ShareAlike (CC BY-SA 4.0) applies to distributed modifications of these records.",
+      "downloadedAt": "2026-12-23T05:44:48.107894+00:00",
+      "files": [
+        {
+          "filename": "ARC-Easy/train-00000-of-00001.parquet",
+          "localPath": "datasets/raw/allenai_ai2_arc/ARC-Easy/train-00000-of-00001.parquet",
+          "sizeBytes": 330598,
+          "sha256": "b315db8a4be597dc7daa50a4e70d48dd7c990c32085629e6ccd8c926beaa80b5"
+        },
+        {
+          "filename": "ARC-Easy/validation-00000-of-00001.parquet",
+          "localPath": "datasets/raw/allenai_ai2_arc/ARC-Easy/validation-00000-of-00001.parquet",
+          "sizeBytes": 86080,
+          "sha256": "ed890ff1e4cef7a7140d3a30dcea3ed2c9d467c6458f447ad9ef0176d8dcbb74"
+        },
+        {
+          "filename": "ARC-Easy/test-00000-of-00001.parquet",
+          "localPath": "datasets/raw/allenai_ai2_arc/ARC-Easy/test-00000-of-00001.parquet",
+          "sizeBytes": 346257,
+          "sha256": "4160597d618ae851c7eb04e281574f3f654776216ac6b6641588d64527b47177"
+        },
+        {
+          "filename": "ARC-Challenge/train-00000-of-00001.parquet",
+          "localPath": "datasets/raw/allenai_ai2_arc/ARC-Challenge/train-00000-of-00001.parquet",
+          "sizeBytes": 189909,
+          "sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb"
+        },
+        {
+          "filename": "ARC-Challenge/validation-00000-of-00001.parquet",
+          "localPath": "datasets/raw/allenai_ai2_arc/ARC-Challenge/validation-00000-of-00001.parquet",
+          "sizeBytes": 55743,
+          "sha256": "395a5c88d1580d69855fbaee9450270578df1ad5af6259771cd0a42c20e99f05"
+        },
+        {
+          "filename": "ARC-Challenge/test-00000-of-00001.parquet",
+          "localPath": "datasets/raw/allenai_ai2_arc/ARC-Challenge/test-00000-of-00001.parquet",
+          "sizeBytes": 203808,
+          "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9"
+        }
+      ],
+      "status": "DOWNLOADED"
+    }
+  ]
+}

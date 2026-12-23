@@ -1,0 +1,32 @@
+{
+  "releaseVersion": "1.0.0",
+  "generatedAt": "2026-12-23T07:33:50.214Z",
+  "sourceDatabase": "LibraryHub_ExamPrep_Staging",
+  "stagingTotals": {
+    "total": 2035,
+    "byLifecycle": {
+      "PUBLISHED": 2016,
+      "VALIDATED": 12,
+      "QUARANTINED": 7
+    }
+  },
+  "releaseFile": "LIBRARYHUB_EXAM_PREP_V1_RELEASE.jsonl",
+  "exportedQuestionCount": 2016,
+  "duplicateQuestionIds": 0,
+  "excludedQuarantined": 7,
+  "excludedValidatedThirdParty": 12,
+  "licensePolicy": "PROPRIETARY_INTERNAL_COMMERCIAL",
+  "sizeBytes": 4225489,
+  "sizeMB": 4.03,
+  "sha256": "bceb3079de5565eb07c63fe0fdf324bc4b8ada024e9b7d7f3771004f25d03b73",
+  "bySubject": {
+    "Quantitative Aptitude": 1100,
+    "Computer Awareness": 287,
+    "Logical Reasoning": 629
+  },
+  "byDifficulty": {
+    "easy": 576,
+    "medium": 1020,
+    "hard": 420
+  }
+}

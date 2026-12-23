@@ -1,0 +1,189 @@
+{
+  "version": "1.0.0",
+  "description": "Hierarchical subject, topic, and subtopic taxonomy for Indian government and competitive examinations.",
+  "subjects": [
+    {
+      "name": "Quantitative Aptitude",
+      "code": "QUANT",
+      "topics": {
+        "Arithmetic": ["Percentage", "Profit and Loss", "Simple and Compound Interest", "Ratio and Proportion", "Average", "Time and Work", "Time Speed Distance", "Number System", "HCF and LCM", "Mixture and Alligation", "Partnership", "Ages"],
+        "Algebra": ["Linear Equations", "Quadratic Equations", "Polynomials", "Identities", "Surds and Indices"],
+        "Geometry": ["Triangles", "Circles", "Quadrilaterals", "Lines and Angles", "Coordinate Geometry"],
+        "Mensuration": ["2D Area and Perimeter", "3D Surface Area and Volume"],
+        "Trigonometry": ["Ratios and Identities", "Heights and Distances"],
+        "Data Interpretation": ["Bar Graphs", "Pie Charts", "Tables", "Line Graphs"],
+        "Probability and Combinatorics": ["Probability", "Permutation and Combination"]
+      }
+    },
+    {
+      "name": "Logical Reasoning",
+      "code": "REASONING",
+      "topics": {
+        "Series": ["Number Series", "Alphabet Series", "Alphanumeric Series"],
+        "Verbal Reasoning": ["Analogies", "Classification", "Coding-Decoding", "Blood Relations", "Direction Sense", "Syllogism", "Order and Ranking", "Seating Arrangement", "Statements and Conclusions", "Calendar and Clock"],
+        "Non-Verbal Reasoning": ["Mirror and Water Images", "Paper Folding", "Embedded Figures", "Pattern Completion", "Counting Figures"],
+        "Puzzles": ["Floor Puzzles", "Box Puzzles", "Scheduling Puzzles"]
+      }
+    },
+    {
+      "name": "General Intelligence",
+      "code": "GI",
+      "topics": {
+        "Analytical Ability": ["Decision Making", "Visual Memory", "Spatial Orientation", "Problem Solving"],
+        "Word and Number Operations": ["Mathematical Operations", "Word Formation", "Dictionary Order", "Venn Diagrams"]
+      }
+    },
+    {
+      "name": "General Knowledge",
+      "code": "GK",
+      "topics": {
+        "Static GK": ["Books and Authors", "Awards and Honours", "Sports", "Important Days", "Art and Culture", "Dances and Music", "National Symbols", "First in India and World", "International Organizations"],
+        "Miscellaneous": ["World Trivia", "Inventions and Discoveries", "Abbreviations", "Famous Personalities"]
+      }
+    },
+    {
+      "name": "General Awareness",
+      "code": "GA",
+      "topics": {
+        "National Affairs": ["Government Schemes", "Committees and Commissions", "Policies and Acts"],
+        "International Affairs": ["Summits and Conferences", "Treaties and Agreements", "World Bodies"]
+      }
+    },
+    {
+      "name": "Indian History",
+      "code": "HIST_IN",
+      "topics": {
+        "Ancient India": ["Indus Valley Civilization", "Vedic Period", "Buddhism and Jainism", "Mauryan Empire", "Gupta Period", "Sangam Age"],
+        "Medieval India": ["Delhi Sultanate", "Mughal Empire", "Bhakti and Sufi Movements", "Vijayanagara and Marathas"],
+        "Modern India": ["British Expansion", "Revolt of 1857", "Socio-Religious Reforms", "Indian National Movement", "Constitutional Developments", "Post-Independence India"]
+      }
+    },
+    {
+      "name": "Indian Geography",
+      "code": "GEOG_IN",
+      "topics": {
+        "Physical Geography of India": ["Physiographic Divisions", "Rivers and Drainage", "Climate and Monsoon", "Soils", "Natural Vegetation"],
+        "Economic and Human Geography": ["Agriculture and Crops", "Minerals and Energy", "Industries", "Transport", "Population and Census", "National Parks and Sanctuaries"]
+      }
+    },
+    {
+      "name": "World Geography",
+      "code": "GEOG_W",
+      "topics": {
+        "Physical World": ["Solar System and Earth", "Lithosphere", "Atmosphere", "Hydrosphere", "Landforms"],
+        "Continents and Countries": ["Capitals and Currencies", "Mountains and Rivers", "Straits and Deserts", "Climate Zones"]
+      }
+    },
+    {
+      "name": "Indian Polity",
+      "code": "POLITY",
+      "topics": {
+        "Governance": ["Parliament and State Legislatures", "Executive", "Judiciary", "Panchayati Raj", "Elections and Commissions"],
+        "Public Administration": ["Federalism", "Centre-State Relations", "Statutory and Constitutional Bodies", "Public Policy"]
+      }
+    },
+    {
+      "name": "Indian Constitution",
+      "code": "CONSTITUTION",
+      "topics": {
+        "Constitutional Framework": ["Historical Background", "Preamble", "Salient Features", "Citizenship", "Fundamental Rights", "Directive Principles (DPSP)", "Fundamental Duties", "Constitutional Amendments", "Emergency Provisions", "Schedules and Articles"]
+      }
+    },
+    {
+      "name": "Indian Economy",
+      "code": "ECONOMY",
+      "topics": {
+        "Macroeconomics": ["National Income and GDP", "Inflation", "Fiscal Policy and Budget", "Monetary Policy and RBI", "Five Year Plans and NITI Aayog"],
+        "Markets and Trade": ["Agriculture and Economy", "Industry and Services", "Balance of Payments", "Taxation and GST", "Poverty and Unemployment"]
+      }
+    },
+    {
+      "name": "Physics",
+      "code": "PHYSICS",
+      "topics": {
+        "Classical Mechanics": ["Motion and Forces", "Work Energy and Power", "Gravitation", "Fluids and Pressure"],
+        "Waves Optics and Heat": ["Heat and Thermodynamics", "Sound and Waves", "Light and Optics"],
+        "Electricity and Modern Physics": ["Electricity", "Magnetism", "Atomic and Nuclear Physics", "Units and Measurements"]
+      }
+    },
+    {
+      "name": "Chemistry",
+      "code": "CHEMISTRY",
+      "topics": {
+        "Physical Chemistry": ["Atomic Structure", "Chemical Bonding", "Acids Bases and Salts", "Thermodynamics and Kinetics", "Solutions"],
+        "Inorganic Chemistry": ["Periodic Table", "Metals and Non-Metals", "Alloys and Ores"],
+        "Organic Chemistry": ["Hydrocarbons", "Polymers and Plastics", "Everyday Chemistry"]
+      }
+    },
+    {
+      "name": "Biology",
+      "code": "BIOLOGY",
+      "topics": {
+        "Human Biology": ["Digestive System", "Respiratory System", "Circulatory System", "Nervous System", "Endocrine System", "Skeleton and Muscles", "Diseases and Immunity", "Vitamins and Nutrition"],
+        "Botany and Zoology": ["Cell Biology", "Genetics and Evolution", "Plant Physiology", "Classification of Organisms", "Microbiology"]
+      }
+    },
+    {
+      "name": "Environmental Science",
+      "code": "ENV",
+      "topics": {
+        "Ecology": ["Ecosystems", "Biodiversity", "Conservation"],
+        "Environmental Issues": ["Pollution", "Climate Change", "International Protocols", "Sustainable Development"]
+      }
+    },
+    {
+      "name": "Computer Awareness",
+      "code": "COMPUTER",
+      "topics": {
+        "Fundamentals": ["Hardware and Software", "Operating Systems", "Memory and Storage", "Number Systems"],
+        "Applications and Networking": ["MS Office", "Internet and Protocols", "Cybersecurity", "Database Basics", "Programming Concepts"]
+      }
+    },
+    {
+      "name": "English Language",
+      "code": "ENGLISH",
+      "topics": {
+        "Grammar": ["Parts of Speech", "Tenses", "Active and Passive Voice", "Direct and Indirect Speech", "Subject-Verb Agreement", "Error Spotting"],
+        "Vocabulary": ["Synonyms and Antonyms", "Idioms and Phrases", "One Word Substitution", "Spelling Correction"],
+        "Comprehension": ["Reading Comprehension", "Cloze Test", "Sentence Rearrangement"]
+      }
+    },
+    {
+      "name": "Hindi Language",
+      "code": "HINDI",
+      "topics": {
+        "व्याकरण (Grammar)": ["संधि", "समास", "अलंकार", "रस और छंद", "कारक", "काल और वाच्य", "वर्तनी शुद्धि"],
+        "शब्दावली (Vocabulary)": ["पर्यायवाची", "विलोम", "मुहावरे और लोकोक्तियाँ", "तत्सम और तद्भव", "अनेक शब्दों के लिए एक शब्द"],
+        "बोधगम्यता (Comprehension)": ["अपठित गद्यांश", "रिक्त स्थान पूर्ति"]
+      }
+    },
+    {
+      "name": "Banking Awareness",
+      "code": "BANKING",
+      "topics": {
+        "Banking System": ["RBI and Monetary Tools", "Commercial Banks", "Financial Markets", "Digital Payments", "NPAs and Basel Norms", "Insurance Basics"]
+      }
+    },
+    {
+      "name": "Current Affairs",
+      "code": "CA",
+      "topics": {
+        "Events": ["National News", "International News", "Sports News", "Science and Technology", "Appointments", "Rankings and Indices", "Awards"]
+      }
+    },
+    {
+      "name": "Uttar Pradesh General Knowledge",
+      "code": "UP_GK",
+      "topics": {
+        "UP Static": ["UP History and Culture", "UP Geography and Rivers", "UP Polity and Districts", "UP Economy and Agriculture", "UP Art Dance and Fairs", "UP Schemes"]
+      }
+    },
+    {
+      "name": "Other State-specific General Knowledge",
+      "code": "STATE_GK",
+      "topics": {
+        "Regional GK": ["Bihar GK", "Rajasthan GK", "Madhya Pradesh GK", "Maharashtra GK", "Other States GK"]
+      }
+    }
+  ]
+}

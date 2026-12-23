@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useAuth } from '../../context/AuthContext';
 import client from '../../services/api/client';
 import { API_ENDPOINTS } from '../../services/api/endpoints';
+import AdminExamPrepModule from '../../components/examPrep/AdminExamPrepModule';
 import {
   Users,
   Clock,
@@ -1359,6 +1360,7 @@ export default function AdminDashboardPage() {
           { id: 'audit-logs', label: 'Audit Trail', icon: Lock },
           { id: 'email-logs', label: 'Email Logs', icon: MailCheck },
           { id: 'overview', label: 'Overview & Reports', icon: Shield },
+          { id: 'exam-prep', label: 'Question Bank', icon: FileText },
         ].map((tab) => {
           const Icon = tab.icon;
           const isActive = activeTab === tab.id;
@@ -2742,6 +2744,9 @@ export default function AdminDashboardPage() {
           )}
         </div>
       )}
+
+      {/* TAB: EXAM PREPARATION / QUESTION BANK */}
+      {activeTab === 'exam-prep' && <AdminExamPrepModule />}
 
       {/* TAB 7: AUDIT LOGS */}
       {activeTab === 'audit-logs' && (

@@ -1,0 +1,204 @@
+{
+  "version": "1.0.0",
+  "description": "Target Indian government and competitive examinations with verified syllabus subject mappings.",
+  "exams": [
+    {
+      "code": "SSC_CGL",
+      "name": "SSC CGL",
+      "category": "SSC",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "General Intelligence", "General Knowledge", "General Awareness", "Indian History", "Indian Geography", "World Geography", "Indian Polity", "Indian Constitution", "Indian Economy", "Physics", "Chemistry", "Biology", "Environmental Science", "Computer Awareness", "English Language", "Current Affairs"]
+    },
+    {
+      "code": "SSC_CHSL",
+      "name": "SSC CHSL",
+      "category": "SSC",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "General Intelligence", "General Knowledge", "General Awareness", "Indian History", "Indian Geography", "Indian Polity", "Indian Constitution", "Indian Economy", "Physics", "Chemistry", "Biology", "Computer Awareness", "English Language", "Current Affairs"]
+    },
+    {
+      "code": "SSC_MTS",
+      "name": "SSC MTS",
+      "category": "SSC",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "General Knowledge", "General Awareness", "Indian History", "Indian Geography", "Indian Polity", "Physics", "Chemistry", "Biology", "English Language", "Current Affairs"]
+    },
+    {
+      "code": "SSC_GD",
+      "name": "SSC GD",
+      "category": "SSC",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "General Knowledge", "General Awareness", "Indian History", "Indian Geography", "Indian Polity", "Physics", "Chemistry", "Biology", "English Language", "Hindi Language", "Current Affairs"]
+    },
+    {
+      "code": "SSC_CPO",
+      "name": "SSC CPO",
+      "category": "SSC",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "General Intelligence", "General Knowledge", "General Awareness", "Indian History", "Indian Geography", "Indian Polity", "Indian Constitution", "Indian Economy", "Physics", "Chemistry", "Biology", "English Language", "Current Affairs"]
+    },
+    {
+      "code": "SSC_STENO",
+      "name": "SSC Stenographer",
+      "category": "SSC",
+      "syllabusSubjects": ["Logical Reasoning", "General Intelligence", "General Knowledge", "General Awareness", "Indian History", "Indian Geography", "Indian Polity", "Indian Economy", "Physics", "Chemistry", "Biology", "English Language", "Current Affairs"]
+    },
+    {
+      "code": "RRB_NTPC",
+      "name": "RRB NTPC",
+      "category": "Railways",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "General Intelligence", "General Knowledge", "General Awareness", "Indian History", "Indian Geography", "Indian Polity", "Indian Constitution", "Indian Economy", "Physics", "Chemistry", "Biology", "Environmental Science", "Computer Awareness", "Current Affairs"]
+    },
+    {
+      "code": "RRB_GROUP_D",
+      "name": "RRB Group D",
+      "category": "Railways",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "General Intelligence", "General Knowledge", "General Awareness", "Physics", "Chemistry", "Biology", "Environmental Science", "Current Affairs"]
+    },
+    {
+      "code": "RRB_ALP",
+      "name": "RRB ALP",
+      "category": "Railways",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "General Intelligence", "Physics", "Chemistry", "Biology", "General Awareness", "Current Affairs"]
+    },
+    {
+      "code": "RRB_TECH",
+      "name": "RRB Technician",
+      "category": "Railways",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "General Intelligence", "Physics", "Chemistry", "Biology", "General Awareness", "Current Affairs"]
+    },
+    {
+      "code": "IBPS_PO",
+      "name": "IBPS PO",
+      "category": "Banking",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "English Language", "Banking Awareness", "Computer Awareness", "Indian Economy", "General Awareness", "Current Affairs"]
+    },
+    {
+      "code": "IBPS_CLERK",
+      "name": "IBPS Clerk",
+      "category": "Banking",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "English Language", "Banking Awareness", "Computer Awareness", "Indian Economy", "General Awareness", "Current Affairs"]
+    },
+    {
+      "code": "IBPS_RRB",
+      "name": "IBPS RRB",
+      "category": "Banking",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "English Language", "Hindi Language", "Banking Awareness", "Computer Awareness", "General Awareness", "Current Affairs"]
+    },
+    {
+      "code": "SBI_PO",
+      "name": "SBI PO",
+      "category": "Banking",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "English Language", "Banking Awareness", "Computer Awareness", "Indian Economy", "General Awareness", "Current Affairs"]
+    },
+    {
+      "code": "SBI_CLERK",
+      "name": "SBI Clerk",
+      "category": "Banking",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "English Language", "Banking Awareness", "Computer Awareness", "General Awareness", "Current Affairs"]
+    },
+    {
+      "code": "RBI_ASSISTANT",
+      "name": "RBI Assistant",
+      "category": "Banking",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "English Language", "Banking Awareness", "Computer Awareness", "Indian Economy", "General Awareness", "Current Affairs"]
+    },
+    {
+      "code": "UPSC_CSE_PRELIMS",
+      "name": "UPSC Civil Services Prelims",
+      "category": "UPSC and State Examinations",
+      "syllabusSubjects": ["Indian History", "Indian Geography", "World Geography", "Indian Polity", "Indian Constitution", "Indian Economy", "Environmental Science", "Physics", "Chemistry", "Biology", "General Knowledge", "General Awareness", "Quantitative Aptitude", "Logical Reasoning", "English Language", "Current Affairs"]
+    },
+    {
+      "code": "UPPSC_PCS",
+      "name": "UPPSC PCS",
+      "category": "UPSC and State Examinations",
+      "syllabusSubjects": ["Indian History", "Indian Geography", "World Geography", "Indian Polity", "Indian Constitution", "Indian Economy", "Environmental Science", "Physics", "Chemistry", "Biology", "Uttar Pradesh General Knowledge", "General Knowledge", "Quantitative Aptitude", "Logical Reasoning", "Hindi Language", "Current Affairs"]
+    },
+    {
+      "code": "UPSSSC_PET",
+      "name": "UPSSSC PET",
+      "category": "UPSC and State Examinations",
+      "syllabusSubjects": ["Indian History", "Indian Geography", "Indian Polity", "Indian Constitution", "Indian Economy", "Physics", "Chemistry", "Biology", "Quantitative Aptitude", "Logical Reasoning", "Hindi Language", "English Language", "General Awareness", "Current Affairs", "Uttar Pradesh General Knowledge"]
+    },
+    {
+      "code": "UPSSSC_JA",
+      "name": "UPSSSC Junior Assistant",
+      "category": "UPSC and State Examinations",
+      "syllabusSubjects": ["Hindi Language", "Logical Reasoning", "General Knowledge", "General Awareness", "Computer Awareness", "Uttar Pradesh General Knowledge", "Current Affairs"]
+    },
+    {
+      "code": "BIHAR_PCS",
+      "name": "Bihar PCS",
+      "category": "UPSC and State Examinations",
+      "syllabusSubjects": ["Indian History", "Indian Geography", "World Geography", "Indian Polity", "Indian Constitution", "Indian Economy", "Physics", "Chemistry", "Biology", "Other State-specific General Knowledge", "General Knowledge", "Quantitative Aptitude", "Logical Reasoning", "Current Affairs"]
+    },
+    {
+      "code": "STATE_PSC",
+      "name": "Other State PSC examinations",
+      "category": "UPSC and State Examinations",
+      "syllabusSubjects": ["Indian History", "Indian Geography", "Indian Polity", "Indian Constitution", "Indian Economy", "Environmental Science", "Other State-specific General Knowledge", "General Knowledge", "Current Affairs"]
+    },
+    {
+      "code": "UP_POLICE_CONSTABLE",
+      "name": "UP Police Constable",
+      "category": "Police and Defence",
+      "syllabusSubjects": ["General Knowledge", "General Awareness", "Hindi Language", "Quantitative Aptitude", "Logical Reasoning", "General Intelligence", "Indian History", "Indian Geography", "Indian Polity", "Indian Constitution", "Uttar Pradesh General Knowledge", "Current Affairs"]
+    },
+    {
+      "code": "UP_POLICE_SI",
+      "name": "UP Police SI",
+      "category": "Police and Defence",
+      "syllabusSubjects": ["Hindi Language", "Indian Constitution", "Indian Polity", "General Knowledge", "General Awareness", "Quantitative Aptitude", "Logical Reasoning", "General Intelligence", "Uttar Pradesh General Knowledge", "Current Affairs"]
+    },
+    {
+      "code": "DELHI_POLICE",
+      "name": "Delhi Police",
+      "category": "Police and Defence",
+      "syllabusSubjects": ["General Knowledge", "General Awareness", "Logical Reasoning", "Quantitative Aptitude", "Computer Awareness", "Indian History", "Indian Geography", "Indian Polity", "Current Affairs"]
+    },
+    {
+      "code": "NDA",
+      "name": "NDA",
+      "category": "Police and Defence",
+      "syllabusSubjects": ["Quantitative Aptitude", "Physics", "Chemistry", "Biology", "Indian History", "Indian Geography", "World Geography", "Indian Polity", "English Language", "General Knowledge", "Current Affairs"]
+    },
+    {
+      "code": "CDS",
+      "name": "CDS",
+      "category": "Police and Defence",
+      "syllabusSubjects": ["Quantitative Aptitude", "English Language", "Indian History", "Indian Geography", "Indian Polity", "Indian Economy", "Physics", "Chemistry", "Biology", "Environmental Science", "General Knowledge", "Current Affairs"]
+    },
+    {
+      "code": "AFCAT",
+      "name": "AFCAT",
+      "category": "Police and Defence",
+      "syllabusSubjects": ["Quantitative Aptitude", "Logical Reasoning", "English Language", "General Knowledge", "General Awareness", "Indian History", "Indian Geography", "Indian Polity", "Current Affairs"]
+    },
+    {
+      "code": "CAPF",
+      "name": "CAPF",
+      "category": "Police and Defence",
+      "syllabusSubjects": ["General Knowledge", "General Awareness", "Indian History", "Indian Geography", "Indian Polity", "Indian Constitution", "Indian Economy", "Physics", "Chemistry", "Biology", "Environmental Science", "Quantitative Aptitude", "Logical Reasoning", "English Language", "Current Affairs"]
+    },
+    {
+      "code": "AGNIVEER",
+      "name": "Agniveer",
+      "category": "Police and Defence",
+      "syllabusSubjects": ["General Knowledge", "Physics", "Chemistry", "Biology", "Quantitative Aptitude", "Logical Reasoning", "English Language", "Computer Awareness"]
+    },
+    {
+      "code": "CTET",
+      "name": "CTET",
+      "category": "Teaching",
+      "syllabusSubjects": ["Hindi Language", "English Language", "Quantitative Aptitude", "Environmental Science", "General Knowledge", "Physics", "Chemistry", "Biology", "Indian History", "Indian Geography", "Indian Polity"]
+    },
+    {
+      "code": "UPTET",
+      "name": "UPTET",
+      "category": "Teaching",
+      "syllabusSubjects": ["Hindi Language", "English Language", "Quantitative Aptitude", "Environmental Science", "Uttar Pradesh General Knowledge", "Indian History", "Indian Geography", "Indian Polity"]
+    },
+    {
+      "code": "STATE_TET",
+      "name": "Other State TET examinations",
+      "category": "Teaching",
+      "syllabusSubjects": ["Hindi Language", "English Language", "Quantitative Aptitude", "Environmental Science", "Other State-specific General Knowledge"]
+    }
+  ]
+}

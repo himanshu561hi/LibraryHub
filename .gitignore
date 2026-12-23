@@ -11,9 +11,10 @@ lerna-debug.log*
 node_modules
 frontend/node_modules
 backend/node_modules
+question-bank/datasets/
+question-bank/master/
 
 # Production Builds
-dist
 frontend/dist
 dist-ssr
 
@@ -45,3 +46,17 @@ frontend/.vite
 *.njsproj
 *.sln
 *.sw?
+
+# Question Bank large raw/processed/proprietary archives & generated JSONL/CSV/Parquet
+question-bank/datasets/
+question-bank/master/
+question-bank/categorized/
+question-bank/v2/
+question-bank/v2_1/
+question-bank/v3/
+question-bank/v3_1/
+question-bank/release/*.jsonl
+question-bank/reports/discovered_datasets.json
+question-bank/phase4_metrics.json
+*.parquet
+*.jsonl

@@ -1,0 +1,156 @@
+{
+  "version": "1.0.0",
+  "policy": "Commercial SaaS eligible licenses only (CC0, CC-BY, MIT, Apache-2.0, CC-BY-SA with documented attribution/ShareAlike notes). No NC, ND, unknown, gated, or copyrighted coaching content.",
+  "acceptedSources": [
+    {
+      "id": "ai4bharat/MILU-1.5",
+      "datasetName": "AI4Bharat MILU-1.5 (English & Hindi)",
+      "type": "huggingface",
+      "repoId": "ai4bharat/MILU-1.5",
+      "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+      "license": "CC-BY-4.0",
+      "attribution": "AI4Bharat (MILU: A Multi-task Indic Language Understanding Benchmark, CC BY 4.0). https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "files": [
+        "English/test-00000-of-00001.parquet",
+        "English/validation-00000-of-00001.parquet",
+        "Hindi/test-00000-of-00001.parquet",
+        "Hindi/validation-00000-of-00001.parquet"
+      ],
+      "notes": "Multi-task Indic Language Understanding Benchmark covering Indian national and state competitive exams in English and Hindi."
+    },
+    {
+      "id": "deepmind/aqua_rat",
+      "datasetName": "DeepMind AQuA-RAT",
+      "type": "huggingface",
+      "repoId": "deepmind/aqua_rat",
+      "sourceUrl": "https://huggingface.co/datasets/deepmind/aqua_rat",
+      "license": "Apache-2.0",
+      "attribution": "DeepMind AQuA-RAT (Ling et al., ACL 2017, Apache License 2.0). https://huggingface.co/datasets/deepmind/aqua_rat",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "files": [
+        "raw/train-00000-of-00001.parquet",
+        "raw/validation-00000-of-00001.parquet",
+        "raw/test-00000-of-00001.parquet"
+      ],
+      "notes": "Algebraic and Quantitative Aptitude MCQs with step-by-step rationales (explanations)."
+    },
+    {
+      "id": "CohereLabs/Global-MMLU",
+      "datasetName": "CohereLabs Global-MMLU (EN & HI)",
+      "type": "huggingface",
+      "repoId": "CohereLabs/Global-MMLU",
+      "sourceUrl": "https://huggingface.co/datasets/CohereLabs/Global-MMLU",
+      "license": "Apache-2.0",
+      "attribution": "Cohere For AI / CohereLabs Global-MMLU (Apache License 2.0). https://huggingface.co/datasets/CohereLabs/Global-MMLU",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "files": [
+        "en/dev-00000-of-00001.parquet",
+        "en/test-00000-of-00001.parquet",
+        "hi/dev-00000-of-00001.parquet",
+        "hi/test-00000-of-00001.parquet"
+      ],
+      "notes": "Multilingual culturally-verified MMLU benchmark in English and Hindi across 57 subjects."
+    },
+    {
+      "id": "cais/mmlu",
+      "datasetName": "CAIS MMLU",
+      "type": "huggingface",
+      "repoId": "cais/mmlu",
+      "sourceUrl": "https://huggingface.co/datasets/cais/mmlu",
+      "license": "MIT",
+      "attribution": "Hendrycks et al., Measuring Massive Multitask Language Understanding (MIT License). https://huggingface.co/datasets/cais/mmlu",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "files": [
+        "all/dev-00000-of-00001.parquet",
+        "all/validation-00000-of-00001.parquet",
+        "all/test-00000-of-00001.parquet"
+      ],
+      "notes": "57 academic and professional subjects; deduplicated against Global-MMLU during pipeline."
+    },
+    {
+      "id": "TIGER-Lab/MMLU-Pro",
+      "datasetName": "TIGER-Lab MMLU-Pro",
+      "type": "huggingface",
+      "repoId": "TIGER-Lab/MMLU-Pro",
+      "sourceUrl": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+      "license": "MIT",
+      "attribution": "TIGER-Lab MMLU-Pro (MIT License). https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "files": [
+        "data/validation-00000-of-00001.parquet",
+        "data/test-00000-of-00001.parquet"
+      ],
+      "notes": "Challenging multi-subject reasoning and knowledge MCQs (up to 10 options normalized cleanly)."
+    },
+    {
+      "id": "allenai/qasc",
+      "datasetName": "AI2 QASC",
+      "type": "huggingface",
+      "repoId": "allenai/qasc",
+      "sourceUrl": "https://huggingface.co/datasets/allenai/qasc",
+      "license": "CC-BY-4.0",
+      "attribution": "Allen Institute for AI — QASC (Khot et al., AAAI 2020, CC BY 4.0). https://huggingface.co/datasets/allenai/qasc",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "files": [
+        "data/train-00000-of-00001.parquet",
+        "data/validation-00000-of-00001.parquet"
+      ],
+      "notes": "Elementary and middle-school science MCQs with 8 choices and combined fact explanations."
+    },
+    {
+      "id": "tau/commonsense_qa",
+      "datasetName": "TAU CommonsenseQA",
+      "type": "huggingface",
+      "repoId": "tau/commonsense_qa",
+      "sourceUrl": "https://huggingface.co/datasets/tau/commonsense_qa",
+      "license": "MIT",
+      "attribution": "Talmor et al., CommonsenseQA (MIT License). https://huggingface.co/datasets/tau/commonsense_qa",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": false,
+      "files": [
+        "data/train-00000-of-00001.parquet",
+        "data/validation-00000-of-00001.parquet"
+      ],
+      "notes": "5-option verbal reasoning and commonsense knowledge MCQs."
+    },
+    {
+      "id": "allenai/ai2_arc",
+      "datasetName": "AI2 ARC (Easy & Challenge)",
+      "type": "huggingface",
+      "repoId": "allenai/ai2_arc",
+      "sourceUrl": "https://huggingface.co/datasets/allenai/ai2_arc",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Allen Institute for AI — AI2 Reasoning Challenge (Clark et al., 2018, CC BY-SA 4.0). https://huggingface.co/datasets/allenai/ai2_arc",
+      "sourceType": "OPEN_DATASET",
+      "shareAlike": true,
+      "files": [
+        "ARC-Easy/train-00000-of-00001.parquet",
+        "ARC-Easy/validation-00000-of-00001.parquet",
+        "ARC-Easy/test-00000-of-00001.parquet",
+        "ARC-Challenge/train-00000-of-00001.parquet",
+        "ARC-Challenge/validation-00000-of-00001.parquet",
+        "ARC-Challenge/test-00000-of-00001.parquet"
+      ],
+      "notes": "Grade-school science MCQs. ShareAlike (CC BY-SA 4.0) applies to distributed modifications of these records."
+    },
+    {
+      "id": "opentdb/api",
+      "datasetName": "Open Trivia Database (OpenTDB)",
+      "type": "opentdb",
+      "sourceUrl": "https://opentdb.com/api_config.php",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Open Trivia Database (https://opentdb.com), licensed under CC BY-SA 4.0.",
+      "sourceType": "OPEN_API",
+      "shareAlike": true,
+      "maxQuestions": 2500,
+      "notes": "Verified general knowledge, history, geography, science, and computer MCQs. ShareAlike applies to redistributed derivatives."
+    }
+  ]
+}

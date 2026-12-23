@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useAuth } from '../../context/AuthContext';
 import client from '../../services/api/client';
 import { API_ENDPOINTS } from '../../services/api/endpoints';
+import StudentExamPrepModule from '../../components/examPrep/StudentExamPrepModule';
 import {
   User as UserIcon,
   Clock,
@@ -272,6 +273,18 @@ export default function StudentDashboardPage() {
         >
           My Profile & Goals
         </button>
+        {dashboardData?.features?.examPrepEnabled === true && (
+          <button
+            onClick={() => setActiveTab('exam-prep')}
+            className={`px-3.5 py-2.5 sm:px-4 sm:py-3 text-xs sm:text-sm font-bold border-b-2 transition-colors whitespace-nowrap shrink-0 ${
+              activeTab === 'exam-prep'
+                ? 'border-brand-gold-500 text-brand-navy-950'
+                : 'border-transparent text-brand-navy-500 hover:text-brand-navy-800'
+            }`}
+          >
+            Exam Preparation
+          </button>
+        )}
       </div>
 
       {/* TAB 1: OVERVIEW & ATTENDANCE ACTION */}
@@ -757,6 +770,9 @@ export default function StudentDashboardPage() {
           </form>
         </div>
       )}
+
+      {/* TAB 5: EXAM PREPARATION (only rendered when Admin enables visibility) */}
+      {activeTab === 'exam-prep' && dashboardData?.features?.examPrepEnabled === true && <StudentExamPrepModule />}
     </div>
   );
 }

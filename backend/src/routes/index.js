@@ -9,6 +9,7 @@ import attendanceRoutes from './attendance.routes.js';
 import emailRoutes from './email.routes.js';
 import adminRoutes from './admin.routes.js';
 import jobsRoutes from './jobs.routes.js';
+import examPrepRoutes from './examPrep.routes.js';
 
 const router = Router();
 
@@ -41,5 +42,8 @@ router.use('/admin', adminRoutes);
 
 // Serverless / Scheduled Background Jobs endpoints
 router.use('/jobs', jobsRoutes);
+
+// Centralized Government Exam MCQ & Practice Module endpoints
+router.use('/exam-prep', examPrepRoutes);
 
 export default router;

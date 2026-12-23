@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-12-23T05:44:48.108994+00:00",
+  "licenses": [
+    {
+      "datasetName": "AI4Bharat MILU-1.5 (English & Hindi)",
+      "sourceUrl": "https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+      "license": "CC-BY-4.0",
+      "commercialUseAllowed": true,
+      "shareAlikeRequired": false,
+      "attributionRequired": true,
+      "attributionText": "AI4Bharat (MILU: A Multi-task Indic Language Understanding Benchmark, CC BY 4.0). https://huggingface.co/datasets/ai4bharat/MILU-1.5",
+      "licenseStatus": "APPROVED"
+    },
+    {
+      "datasetName": "DeepMind AQuA-RAT",
+      "sourceUrl": "https://huggingface.co/datasets/deepmind/aqua_rat",
+      "license": "Apache-2.0",
+      "commercialUseAllowed": true,
+      "shareAlikeRequired": false,
+      "attributionRequired": true,
+      "attributionText": "DeepMind AQuA-RAT (Ling et al., ACL 2017, Apache License 2.0). https://huggingface.co/datasets/deepmind/aqua_rat",
+      "licenseStatus": "APPROVED"
+    },
+    {
+      "datasetName": "CohereLabs Global-MMLU (EN & HI)",
+      "sourceUrl": "https://huggingface.co/datasets/CohereLabs/Global-MMLU",
+      "license": "Apache-2.0",
+      "commercialUseAllowed": true,
+      "shareAlikeRequired": false,
+      "attributionRequired": true,
+      "attributionText": "Cohere For AI / CohereLabs Global-MMLU (Apache License 2.0). https://huggingface.co/datasets/CohereLabs/Global-MMLU",
+      "licenseStatus": "APPROVED"
+    },
+    {
+      "datasetName": "CAIS MMLU",
+      "sourceUrl": "https://huggingface.co/datasets/cais/mmlu",
+      "license": "MIT",
+      "commercialUseAllowed": true,
+      "shareAlikeRequired": false,
+      "attributionRequired": true,
+      "attributionText": "Hendrycks et al., Measuring Massive Multitask Language Understanding (MIT License). https://huggingface.co/datasets/cais/mmlu",
+      "licenseStatus": "APPROVED"
+    },
+    {
+      "datasetName": "TIGER-Lab MMLU-Pro",
+      "sourceUrl": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+      "license": "MIT",
+      "commercialUseAllowed": true,
+      "shareAlikeRequired": false,
+      "attributionRequired": true,
+      "attributionText": "TIGER-Lab MMLU-Pro (MIT License). https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+      "licenseStatus": "APPROVED"
+    },
+    {
+      "datasetName": "AI2 QASC",
+      "sourceUrl": "https://huggingface.co/datasets/allenai/qasc",
+      "license": "CC-BY-4.0",
+      "commercialUseAllowed": true,
+      "shareAlikeRequired": false,
+      "attributionRequired": true,
+      "attributionText": "Allen Institute for AI — QASC (Khot et al., AAAI 2020, CC BY 4.0). https://huggingface.co/datasets/allenai/qasc",
+      "licenseStatus": "APPROVED"
+    },
+    {
+      "datasetName": "TAU CommonsenseQA",
+      "sourceUrl": "https://huggingface.co/datasets/tau/commonsense_qa",
+      "license": "MIT",
+      "commercialUseAllowed": true,
+      "shareAlikeRequired": false,
+      "attributionRequired": true,
+      "attributionText": "Talmor et al., CommonsenseQA (MIT License). https://huggingface.co/datasets/tau/commonsense_qa",
+      "licenseStatus": "APPROVED"
+    },
+    {
+      "datasetName": "AI2 ARC (Easy & Challenge)",
+      "sourceUrl": "https://huggingface.co/datasets/allenai/ai2_arc",
+      "license": "CC-BY-SA-4.0",
+      "commercialUseAllowed": true,
+      "shareAlikeRequired": true,
+      "attributionRequired": true,
+      "attributionText": "Allen Institute for AI — AI2 Reasoning Challenge (Clark et al., 2018, CC BY-SA 4.0). https://huggingface.co/datasets/allenai/ai2_arc",
+      "licenseStatus": "APPROVED"
+    }
+  ]
+}

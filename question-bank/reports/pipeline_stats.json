@@ -1,0 +1,22 @@
+{
+  "rawExtractedCount": 197735,
+  "normalizedCount": 197735,
+  "extractByDataset": {
+    "milu_1_5": 29664,
+    "aqua_rat": 97975,
+    "global_mmlu": 14327,
+    "cais_mmlu": 15858,
+    "mmlu_pro": 12102,
+    "qasc": 9060,
+    "commonsense_qa": 10962,
+    "ai2_arc": 7787,
+    "opentdb": 0
+  },
+  "inputCount": 195129,
+  "exactDuplicatesRemoved": 15765,
+  "nearDuplicatesRemoved": 18237,
+  "conflictingAnswerKeysQuarantined": 11100,
+  "uniqueAfterDedup": 150027,
+  "invalidBeforeDedup": 2606,
+  "totalQuarantined": 13706
+}

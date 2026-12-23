@@ -1,0 +1,199 @@
+{
+  "generatedAt": "2026-12-23T05:47:21.799153+00:00",
+  "discovery": {
+    "totalDatasetsDiscovered": 237,
+    "huggingfaceDiscovered": 232,
+    "githubDiscovered": 4
+  },
+  "datasets": {
+    "totalDownloaded": 8,
+    "acceptedCount": 8,
+    "rejectedCount": 10,
+    "acceptedSources": [
+      "AI4Bharat MILU-1.5 (English & Hindi)",
+      "DeepMind AQuA-RAT",
+      "CohereLabs Global-MMLU (EN & HI)",
+      "CAIS MMLU",
+      "TIGER-Lab MMLU-Pro",
+      "AI2 QASC",
+      "TAU CommonsenseQA",
+      "AI2 ARC (Easy & Challenge)"
+    ],
+    "rejectionReasons": [
+      {
+        "id": "bharatgenai/ParamBench",
+        "reason": "Dataset card explicitly restricts use to non-commercial research and evaluation; ineligible for commercial SaaS platform.",
+        "license": "Non-commercial research and evaluation"
+      },
+      {
+        "id": "ai4bharat/MILU",
+        "reason": "Gated Hugging Face dataset requiring interactive user login and terms acceptance. Superseded by accessible ungated ai4bharat/MILU-1.5 (CC-BY-4.0).",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "id": "allenai/sciq",
+        "reason": "Non-Commercial (NC) license explicitly prohibits commercial SaaS reuse.",
+        "license": "cc-by-nc-3.0"
+      },
+      {
+        "id": "allenai/openbookqa",
+        "reason": "License metadata on Hugging Face is 'unknown'; excluded under strict commercial provenance policy.",
+        "license": "unknown"
+      },
+      {
+        "id": "UBC-ViL/BlackSwanSuite-MCQ",
+        "reason": "Non-Commercial ShareAlike (NC-SA) license prohibits commercial reuse.",
+        "license": "cc-by-nc-sa-4.0"
+      },
+      {
+        "id": "adalat-ai/indian-legal-exam-benchmark",
+        "reason": "Gated dataset requiring Hugging Face authentication; blocked without user credentials.",
+        "license": "mit"
+      },
+      {
+        "id": "data.gov.in",
+        "reason": "No standardized machine-readable MCQ question bank dataset verified for bulk exam-question extraction; individual datasets must be audited separately.",
+        "license": "GODL-India (varies by dataset)"
+      },
+      {
+        "id": "upsc.gov.in",
+        "reason": "Publicly available exam PDFs do not carry an explicit commercial redistribution license for question banks; excluded pending legal clearance.",
+        "license": "Government website copyright / unclear commercial redistribution"
+      },
+      {
+        "id": "ssc.gov.in",
+        "reason": "No openly licensed bulk MCQ feed; portal content is not assumed commercially redistributable.",
+        "license": "Government website copyright / unclear commercial redistribution"
+      },
+      {
+        "id": "FreedomIntelligence/MMLU_Hindi",
+        "reason": "Excluded in favor of CohereLabs/Global-MMLU (Apache-2.0) Hindi split which provides higher cultural verification and cleaner parquet schema.",
+        "license": "mit (auto-translated, unverified provenance)"
+      }
+    ]
+  },
+  "counts": {
+    "originalQuestionCount": 197735,
+    "totalProcessedQuestions": 197735,
+    "exactDuplicatesRemoved": 15765,
+    "nearDuplicatesRemoved": 18237,
+    "conflictingAnswerKeysQuarantined": 11100,
+    "invalidQuestionsQuarantined": 13706,
+    "uniqueValidQuestions": 150027,
+    "independentlyVerifiedQuestions": 12,
+    "questionsRequiringReview": 150027,
+    "englishQuestionCount": 134742,
+    "hindiQuestionCount": 29037,
+    "bilingualQuestionCount": 13752,
+    "missingExplanations": 69495,
+    "missingTranslations": 136275
+  },
+  "distributions": {
+    "bySubject": {
+      "Quantitative Aptitude": 74806,
+      "Physics": 22603,
+      "General Knowledge": 15836,
+      "Logical Reasoning": 12243,
+      "Biology": 4425,
+      "Indian Economy": 3320,
+      "Indian Constitution": 2922,
+      "Chemistry": 2544,
+      "General Awareness": 2137,
+      "Indian History": 1936,
+      "World Geography": 1791,
+      "Computer Awareness": 1697,
+      "Banking Awareness": 1395,
+      "Indian Polity": 1276,
+      "English Language": 516,
+      "Hindi Language": 450,
+      "Environmental Science": 69,
+      "Uttar Pradesh General Knowledge": 47,
+      "Indian Geography": 14
+    },
+    "byExam": {
+      "SSC_CGL": 148277,
+      "UPSC_CSE_PRELIMS": 146582,
+      "SSC_CHSL": 146459,
+      "RRB_NTPC": 145999,
+      "CAPF": 144818,
+      "SSC_CPO": 144763,
+      "UPPSC_PCS": 144307,
+      "BIHAR_PCS": 143874,
+      "SSC_GD": 138853,
+      "SSC_MTS": 138522,
+      "AGNIVEER": 134879,
+      "RRB_GROUP_D": 134859,
+      "UPSSSC_PET": 129315,
+      "CDS": 127670,
+      "NDA": 126059,
+      "CTET": 124681,
+      "RRB_ALP": 118822,
+      "RRB_TECH": 118822,
+      "UP_POLICE_CONSTABLE": 111838,
+      "DELHI_POLICE": 110234,
+      "UP_POLICE_SI": 109903,
+      "AFCAT": 109054,
+      "IBPS_CLERK": 96153,
+      "IBPS_PO": 96153,
+      "RBI_ASSISTANT": 96153,
+      "SBI_PO": 96153,
+      "IBPS_RRB": 93272,
+      "SBI_CLERK": 92822,
+      "UPTET": 79136,
+      "STATE_TET": 75862,
+      "SSC_STENO": 67111,
+      "UPSSSC_JA": 32667,
+      "STATE_PSC": 25865
+    },
+    "byLicense": {
+      "Apache-2.0": 85938,
+      "CC-BY-4.0": 37538,
+      "MIT": 18818,
+      "CC-BY-SA-4.0": 7733
+    },
+    "byDataset": {
+      "DeepMind AQuA-RAT": 72225,
+      "AI4Bharat MILU-1.5 (English & Hindi)": 29286,
+      "CohereLabs Global-MMLU (EN & HI)": 13713,
+      "TAU CommonsenseQA": 10806,
+      "AI2 QASC": 8252,
+      "AI2 ARC (Easy & Challenge)": 7733,
+      "TIGER-Lab MMLU-Pro": 6591,
+      "CAIS MMLU": 1421
+    },
+    "byDifficulty": {
+      "unspecified": 116645,
+      "easy": 13421,
+      "medium": 10806,
+      "hard": 9155
+    },
+    "byAnswerStatus": {
+      "SOURCE_PROVIDED": 150015,
+      "VERIFIED": 12
+    },
+    "byReviewStatus": {
+      "PENDING": 149563,
+      "NEEDS_DATE_CONTEXT": 464
+    },
+    "quarantineByReason": {
+      "CONFLICTING_ANSWER_KEY_NEAR_DUPLICATE": 11076,
+      "DUPLICATE_OPTIONS": 2575,
+      "CONFLICTING_ANSWER_KEY_EXACT_DUPLICATE": 24,
+      "MISSING_DIAGRAM_OR_IMAGE_ASSET": 12,
+      "QUESTION_TOO_SHORT": 10,
+      "EMPTY_OPTION_TEXT": 7,
+      "MATH_ANSWER_MISMATCH": 2
+    }
+  },
+  "storage": {
+    "masterJsonlBytes": 309033424,
+    "masterCsvBytes": 185771919,
+    "masterParquetBytes": 52192201,
+    "quarantineJsonlBytes": 30628568,
+    "totalMasterBytes": 546997544,
+    "masterJsonlHuman": "294.72 MB",
+    "masterCsvHuman": "177.17 MB",
+    "masterParquetHuman": "49.77 MB",
+    "totalMasterHuman": "521.66 MB"
+  }
+}

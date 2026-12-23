@@ -17,6 +17,7 @@ export const connectDatabase = async () => {
     const opts = {
       bufferCommands: false,
       serverSelectionTimeoutMS: 8000,
+      ...(process.env.MONGODB_DB_NAME?.trim() ? { dbName: process.env.MONGODB_DB_NAME.trim() } : {}),
       ...config.mongo.options,
     };
 

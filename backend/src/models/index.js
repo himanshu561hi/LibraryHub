@@ -11,4 +11,20 @@ export { AuditLog } from './AuditLog.js';
 export { SiteSetting } from './SiteSetting.js';
 export { RegistrationApplication } from './RegistrationApplication.js';
 export { EmailDeliveryLog } from './EmailDeliveryLog.js';
+export {
+  Question,
+  QuestionVersion,
+  Exam,
+  ExamSyllabus,
+  Subject,
+  Topic,
+  QuestionReview,
+  QuestionSource,
+  DatasetImportJob,
+  PracticeSession,
+  MockTest,
+  ExamAttempt,
+  QuestionBookmark,
+  QuestionReport,
+} from './examPrep/index.js';
 

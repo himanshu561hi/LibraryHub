@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-import { User, Membership, Attendance, DailyAttendanceCode, FeeInvoice, Payment } from '../models/index.js';
+import { User, Membership, Attendance, DailyAttendanceCode, FeeInvoice, Payment, SiteSetting } from '../models/index.js';
 import { successResponse, errorResponse } from '../utils/response.js';
 import { formatDateKey } from '../utils/billingCalculator.js';
 import { getKolkataDateKey } from '../utils/attendanceCode.js';
@@ -111,6 +111,10 @@ export const getStudentDashboard = async (req, res, next) => {
       }
     }
 
+    // 5. Feature visibility flag (default: false / hidden in student dashboard)
+    const examPrepSetting = await SiteSetting.findOne({ key: 'exam_prep_enabled' }).lean();
+    const examPrepEnabled = examPrepSetting?.value === true;
+
     return successResponse(
       res,
       {
@@ -122,6 +126,9 @@ export const getStudentDashboard = async (req, res, next) => {
           picture: user?.picture || null,
           targetExam: user?.targetExam || '',
           isMember: membership ? membership.status === 'active' : Boolean(user?.isMember),
+        },
+        features: {
+          examPrepEnabled,
         },
         membership,
         todayAttendance: todayAttendance

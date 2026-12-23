@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bharatgenai/ParamBench",
+    "url": "https://huggingface.co/datasets/bharatgenai/ParamBench",
+    "license": "Non-commercial research and evaluation",
+    "reason": "Dataset card explicitly restricts use to non-commercial research and evaluation; ineligible for commercial SaaS platform."
+  },
+  {
+    "id": "ai4bharat/MILU",
+    "url": "https://huggingface.co/datasets/ai4bharat/MILU",
+    "license": "CC-BY-4.0",
+    "reason": "Gated Hugging Face dataset requiring interactive user login and terms acceptance. Superseded by accessible ungated ai4bharat/MILU-1.5 (CC-BY-4.0)."
+  },
+  {
+    "id": "allenai/sciq",
+    "url": "https://huggingface.co/datasets/allenai/sciq",
+    "license": "cc-by-nc-3.0",
+    "reason": "Non-Commercial (NC) license explicitly prohibits commercial SaaS reuse."
+  },
+  {
+    "id": "allenai/openbookqa",
+    "url": "https://huggingface.co/datasets/allenai/openbookqa",
+    "license": "unknown",
+    "reason": "License metadata on Hugging Face is 'unknown'; excluded under strict commercial provenance policy."
+  },
+  {
+    "id": "UBC-ViL/BlackSwanSuite-MCQ",
+    "url": "https://huggingface.co/datasets/UBC-ViL/BlackSwanSuite-MCQ",
+    "license": "cc-by-nc-sa-4.0",
+    "reason": "Non-Commercial ShareAlike (NC-SA) license prohibits commercial reuse."
+  },
+  {
+    "id": "adalat-ai/indian-legal-exam-benchmark",
+    "url": "https://huggingface.co/datasets/adalat-ai/indian-legal-exam-benchmark",
+    "license": "mit",
+    "reason": "Gated dataset requiring Hugging Face authentication; blocked without user credentials."
+  },
+  {
+    "id": "data.gov.in",
+    "url": "https://data.gov.in/",
+    "license": "GODL-India (varies by dataset)",
+    "reason": "No standardized machine-readable MCQ question bank dataset verified for bulk exam-question extraction; individual datasets must be audited separately."
+  },
+  {
+    "id": "upsc.gov.in",
+    "url": "https://www.upsc.gov.in/",
+    "license": "Government website copyright / unclear commercial redistribution",
+    "reason": "Publicly available exam PDFs do not carry an explicit commercial redistribution license for question banks; excluded pending legal clearance."
+  },
+  {
+    "id": "ssc.gov.in",
+    "url": "https://ssc.gov.in/",
+    "license": "Government website copyright / unclear commercial redistribution",
+    "reason": "No openly licensed bulk MCQ feed; portal content is not assumed commercially redistributable."
+  },
+  {
+    "id": "FreedomIntelligence/MMLU_Hindi",
+    "url": "https://huggingface.co/datasets/FreedomIntelligence/MMLU_Hindi",
+    "license": "mit (auto-translated, unverified provenance)",
+    "reason": "Excluded in favor of CohereLabs/Global-MMLU (Apache-2.0) Hindi split which provides higher cultural verification and cleaner parquet schema."
+  }
+]
