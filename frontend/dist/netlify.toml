@@ -1,35 +1,4 @@
-# Netlify Configuration for Library Hub Nawalpur (Frontend)
-
-[build]
-  publish = "dist"
-  command = "npm run build"
-
-[build.environment]
-  VITE_API_BASE_URL = "https://library-hub-amber.vercel.app/api/v1"
-
-# Block Netlify Injected Badge / HUD Script
-[[redirects]]
-  from = "/.netlify/scripts/hud*"
-  to = "/index.html"
-  status = 404
-  force = true
-
-# SPA Routing: Redirect all routes to /index.html with status 200
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
-
-# Cache control for Vite hashed static assets
-[[headers]]
-  for = "/assets/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-# Security headers
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Frame-Options = "DENY"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
